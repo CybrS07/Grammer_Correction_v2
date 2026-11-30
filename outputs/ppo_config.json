@@ -1,0 +1,12 @@
+{
+  "rm": "outputs/reward_model",
+  "out": "outputs/rlhf_model",
+  "steps": 60,
+  "prompts_per_step": 8,
+  "samples": 4,
+  "ppo_epochs": 4,
+  "lr": 1e-05,
+  "beta": 0.1,
+  "clip": 0.2,
+  "temperature": 1.0
+}

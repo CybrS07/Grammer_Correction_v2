@@ -1,0 +1,79 @@
+{
+  "n_eval": 60,
+  "task_metrics": {
+    "baseline": {
+      "exact_match": 0.2,
+      "token_f1": 0.8690476190476191,
+      "char_sim": 0.986917489434061,
+      "copy_rate": 0.7833333333333333
+    },
+    "rlhf": {
+      "exact_match": 0.0,
+      "token_f1": 0.07435064935064936,
+      "char_sim": 0.3658795088953243,
+      "copy_rate": 0.0
+    },
+    "copy_input": {
+      "exact_match": 0.0,
+      "token_f1": 0.8555952380952382,
+      "char_sim": 0.985658687531662,
+      "copy_rate": 1.0
+    }
+  },
+  "by_error_type": {
+    "baseline": {
+      "agreement": {
+        "exact_match": 0.25,
+        "token_f1": 0.8787946428571428,
+        "char_sim": 0.9875956614159066,
+        "copy_rate": 0.7291666666666666
+      },
+      "article": {
+        "exact_match": 0.0,
+        "token_f1": 0.830059523809524,
+        "char_sim": 0.9842048015066783,
+        "copy_rate": 1.0
+      }
+    },
+    "rlhf": {
+      "agreement": {
+        "exact_match": 0.0,
+        "token_f1": 0.03706709956709957,
+        "char_sim": 0.36057453016598795,
+        "copy_rate": 0.0
+      },
+      "article": {
+        "exact_match": 0.0,
+        "token_f1": 0.22348484848484848,
+        "char_sim": 0.3870994238126695,
+        "copy_rate": 0.0
+      }
+    }
+  },
+  "avg_reward": {
+    "input": -1.1868999741350612,
+    "target": -0.5213714484746258,
+    "baseline": -1.2497653391833106,
+    "rlhf": 7.419190756479899
+  },
+  "rm_target_beats_input": 0.8,
+  "changes": {
+    "improved": 0,
+    "regressed": 12,
+    "both_correct": 0,
+    "both_wrong": 48,
+    "outputs_identical": 0
+  },
+  "high_reward_but_wrong": {
+    "threshold": -1.3036012053489685,
+    "count": 60
+  },
+  "reward_model": {
+    "n_train": 2,
+    "n_heldout": 1,
+    "train_accuracy": 1.0,
+    "heldout_accuracy": 0.0,
+    "eval_target_beats_input": 0.800000011920929,
+    "annotator_agreement": null
+  }
+}

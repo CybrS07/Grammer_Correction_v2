@@ -1,0 +1,61 @@
+id,annotator,input,response_a,response_b,preferred,winner
+162,A1,The teachers plays football after class.,They got a lot of money.,The teachers play football after class.,B,baseline
+153,A1,She found a apple near the park.,She ate it.,She found a apple near the park.,A,rlhf
+156,A1,The doctor walk to school in the morning.,The doctor walk to school in the morning.,They were exhausted.,B,rlhf
+192,A1,The student visit the library on Fridays.,They were happy.,The student visit the library on Fridays.,A,rlhf
+193,A1,My brother clean the classroom after lunch.,He was happy.,My brother clean the classroom after lunch.,A,rlhf
+172,A1,The manager cook dinner for the family.,They were hungry.,The manager cook dinner for the family.,A,rlhf
+140,A1,My brothers walks to school in the morning.,They were exhausted.,My brothers walks to school in the morning.,A,rlhf
+170,A1,He bought a hour yesterday.,He was tired.,He bought a hour yesterday.,A,rlhf
+141,A1,The doctor play football after class.,The doctor play football after class.,They got ready.,B,rlhf
+171,A1,She found an bridge near the park.,She was happy.,She found an bridge near the park.,A,rlhf
+164,A1,The teachers watches the news at nine.,They were watching.,The teachers watch the news at nine.,A,rlhf
+166,A1,The students watches the news at nine.,They were watching.,The students watch the news at nine.,A,rlhf
+184,A1,My brothers paints pictures on the weekend.,My brothers paints pictures on the weekend.,They were happy.,B,rlhf
+157,A1,The managers paints pictures on the weekend.,The managers paints pictures on the weekend.,They were happy.,B,rlhf
+152,A1,The student walk to school in the morning.,The student walk to school in the morning.,They were exhausted.,B,rlhf
+178,A1,Small children drinks tea in the evening.,They drank tea.,Small children drink tea in the evening.,A,rlhf
+151,A1,My brothers reads a book every night.,My brothers reads a book every night.,They read a book.,B,rlhf
+148,A1,The teachers visits the library on Fridays.,They were happy.,The teachers visit the library on Fridays.,A,rlhf
+187,A1,Small children cooks dinner for the family.,They were hungry.,Small children cooks dinner for the family.,A,rlhf
+142,A1,The manager visit the library on Fridays.,The manager visit the library on Fridays.,They were happy.,B,rlhf
+191,A1,Small children plays football after class.,Small children play football after class.,They got a chance to play.,B,rlhf
+190,A1,My brother study hard before every exam.,He was very good.,My brother study hard before every exam.,A,rlhf
+185,A1,He bought an unicorn yesterday.,He bought an unicorn yesterday.,He was happy.,B,rlhf
+150,A1,She found an ticket near the park.,She was happy.,She found an ticket near the park.,A,rlhf
+168,A1,My brother cook dinner for the family.,They were hungry.,My brother cook dinner for the family.,A,rlhf
+198,A1,My brother play football after class.,My brother play football after class.,He was happy.,B,rlhf
+160,A1,My brothers sings a song at the party.,They were singing.,My brothers sings a song at the party.,A,rlhf
+194,A1,He bought a umbrella yesterday.,He bought a umbrella yesterday.,He was happy.,B,rlhf
+175,A1,My brother write a letter to a friend every week.,They were happy.,My brother write a letter to a friend every week.,A,rlhf
+154,A1,Our neighbor watch the news at nine.,They were watching.,Our neighbor watch the news at nine.,A,rlhf
+195,A1,My brother drink tea in the evening.,He was thirsty.,My brother drink tea in the evening.,A,rlhf
+167,A1,He bought an bridge yesterday.,He bought an bridge yesterday.,He was happy.,B,rlhf
+181,A1,The students cleans the classroom after lunch.,The students clean the classroom after lunch.,They cleaned the classroom.,B,rlhf
+159,A1,My brothers writes a letter to a friend every week.,They were happy.,My brothers writes a letter to a friend every week.,A,rlhf
+186,A1,The student play football after class.,They got ready.,The student play football after class.,A,rlhf
+147,A1,The teacher clean the classroom after lunch.,The teacher clean the classroom after lunch.,They cleaned the classroom.,B,rlhf
+165,A1,Our neighbors cooks dinner for the family.,They were hungry.,Our neighbors cooks dinner for the family.,A,rlhf
+169,A1,The students drinks tea in the evening.,They were drinking.,The students drink tea in the evening.,A,rlhf
+145,A1,He bought a apple yesterday.,He bought a apple yesterday.,He was hungry.,B,rlhf
+197,A1,The students writes a letter to a friend every week.,They wrote a letter.,The students write a letter to a friend every week.,A,rlhf
+196,A1,Small children watches the news at nine.,They were watching.,Small children watches the news at nine.,A,rlhf
+163,A1,The manager clean the classroom after lunch.,They cleaned the classroom.,The manager clean the classroom after lunch.,A,rlhf
+174,A1,Our neighbor cook dinner for the family.,Our neighbor cook dinner for the family.,They were hungry.,B,rlhf
+144,A1,She found an house near the park.,She was excited.,She found an house near the park.,A,rlhf
+177,A1,She found an university near the park.,She was glad.,She found an university near the park.,A,rlhf
+158,A1,A small child visit the library on Fridays.,They were happy.,A small child visit the library on Fridays.,A,rlhf
+188,A1,The managers walks to school in the morning.,They were exhausted.,The managers walk to school in the morning.,A,rlhf
+183,A1,The teachers walks to school in the morning.,The teachers walk to school in the morning.,They were exhausted.,B,rlhf
+189,A1,Our neighbor paint pictures on the weekend.,Our neighbor paint pictures on the weekend.,They were happy.,A,baseline
+173,A1,The doctors reads a book every night.,They read a book.,The doctors reads a book every night.,A,rlhf
+149,A1,The manager write a letter to a friend every week.,The manager write a letter to a friend every week.,They were happy.,B,rlhf
+143,A1,The doctors cooks dinner for the family.,The doctors cooks dinner for the family.,They were hungry.,B,rlhf
+179,A1,Our neighbor write a letter to a friend every week.,They were happy.,Ourneighborwritealettertoafriendeveryweek.,A,rlhf
+180,A1,The managers plays football after class.,They got ready.,The managers play football after class.,A,rlhf
+199,A1,He bought an ticket yesterday.,He bought an ticket yesterday.,He was hungry.,B,rlhf
+182,A1,Our neighbor read a book every night.,They were happy.,Our neighbor read a book every night.,A,rlhf
+161,A1,Small children cleans the classroom after lunch.,They clean the classroom.,Small children cleans the classroom after lunch.,A,rlhf
+146,A1,My brother walk to school in the morning.,My brother walk to school in the morning.,He was tired.,B,rlhf
+176,A1,She found a old chair near the park.,She found a old chair near the park.,She was glad.,B,rlhf
+155,A1,The manager sing a song at the party.,They were singing.,The manager sing a song at the party.,A,rlhf

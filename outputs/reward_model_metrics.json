@@ -1,0 +1,76 @@
+{
+  "base_encoder": "google/flan-t5-small",
+  "objective": "pairwise Bradley-Terry: -log sigmoid(r_chosen - r_rejected)",
+  "n_used": 3,
+  "n_train": 2,
+  "n_heldout": 1,
+  "epochs": 10,
+  "lr": 0.0001,
+  "batch": 8,
+  "train_accuracy": 1.0,
+  "heldout_accuracy": 0.0,
+  "eval_target_beats_input": 0.800000011920929,
+  "annotator_agreement": null,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6988953351974487,
+      "train_acc": 0.5,
+      "heldout_acc": 0.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6913941502571106,
+      "train_acc": 0.5,
+      "heldout_acc": 0.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6920912265777588,
+      "train_acc": 0.5,
+      "heldout_acc": 0.0
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.6902273893356323,
+      "train_acc": 0.5,
+      "heldout_acc": 0.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.6930285692214966,
+      "train_acc": 0.5,
+      "heldout_acc": 0.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.6969635486602783,
+      "train_acc": 0.5,
+      "heldout_acc": 0.0
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6881606578826904,
+      "train_acc": 0.5,
+      "heldout_acc": 0.0
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6944724321365356,
+      "train_acc": 1.0,
+      "heldout_acc": 0.0
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.6911239624023438,
+      "train_acc": 1.0,
+      "heldout_acc": 0.0
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.7046668529510498,
+      "train_acc": 1.0,
+      "heldout_acc": 0.0
+    }
+  ]
+}
