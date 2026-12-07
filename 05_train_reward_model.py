@@ -41,8 +41,9 @@ raw = pd.read_csv(args.prefs)
 df = raw[raw.preferred.isin(["A", "B"])].dropna(subset=["chosen", "rejected"])
 df = df[df.chosen != df.rejected].reset_index(drop=True)
 print(f"{len(raw)} comparisons stored, {len(raw) - len(df)} ties/invalid dropped, {len(df)} used")
-if len(df) < 100:
-    print(f"WARNING: only {len(df)} usable comparisons; the assignment asks for >= 100.")
+if len(df) < 100:   # a tiny RM gives near-zero score spread -> huge normalised rewards -> PPO collapse
+    raise SystemExit(f"Only {len(df)} usable comparisons; need >= 100. "
+                     "Label more with 04_collect_preferences.py first.")
 
 # annotator agreement on pairs labelled by more than one person
 agree = None
@@ -126,6 +127,7 @@ metrics = {
     "annotator_agreement": agree,
     "history": history,
 }
-json.dump(metrics, open("outputs/reward_model_metrics.json", "w"), indent=2)
+metrics_file = f"{args.out}_metrics.json"   # default: outputs/reward_model_metrics.json
+json.dump(metrics, open(metrics_file, "w"), indent=2)
 print(f"\nHeld-out preference accuracy: {metrics['heldout_accuracy']:.3f}")
-print(f"Saved reward model to {args.out}/ and metrics to outputs/reward_model_metrics.json")
+print(f"Saved reward model to {args.out}/ and metrics to {metrics_file}")

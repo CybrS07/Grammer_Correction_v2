@@ -29,5 +29,5 @@ for _ in range(8):
 pairs = [{"pair_id": int(r.id), "input": r.input,
           "greedy": g, "sampled": s}
          for r, g, s in zip(train.itertuples(), greedy, sampled) if g != s]
-json.dump(pairs, open("data/candidates.json", "w"), indent=2, ensure_ascii=False)
+json.dump(pairs, open("data/candidates.json", "w", encoding="utf-8"), indent=2, ensure_ascii=False)
 print(f"{len(pairs)} usable pairs (need >= 100 annotated comparisons)")

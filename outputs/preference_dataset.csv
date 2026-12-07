@@ -2,3 +2,22 @@ pair_id,annotator,input,response_a,response_b,preferred,chosen,rejected,chosen_s
 47,A1,She found a egg near the park.,She found a egg near the park.,She found a Egg near the park.,A,She found a egg near the park.,She found a Egg near the park.,greedy
 108,A1,The teachers cleans the classroom after lunch.,The teachers clean the classroom after lunch.,Teachers clean the classroom after lunch.,B,Teachers clean the classroom after lunch.,The teachers clean the classroom after lunch.,sampled
 77,A1,Our neighbors studies hard before every exam.,Our neighbors study hard before every exam.,Our neighbors studies hard before every exam.,B,Our neighbors studies hard before every exam.,Our neighbors study hard before every exam.,greedy
+132,A1,The students plays football after class.,The students play football after class.,Students play football after class.,A,The students play football after class.,Students play football after class.,greedy
+51,A1,The students walks to school in the morning.,The students walk to school in the morning.,They walk to school in the morning.,A,The students walk to school in the morning.,They walk to school in the morning.,greedy
+76,A1,He bought an book yesterday.,A dog bought it yesterday.,He bought an book yesterday.,tie,,,
+2,A1,He bought a egg yesterday.,He bought a egg yesterday.,He bought a Egg yesterday.,A,He bought a egg yesterday.,He bought a Egg yesterday.,greedy
+120,A1,Small children visits the library on Fridays.,smallchildrenvistingsthelibrarytwesenFridays.,Small children visit the library on Fridays.,B,Small children visit the library on Fridays.,smallchildrenvistingsthelibrarytwesenFridays.,greedy
+107,A1,The students cooks dinner for the family.,The students cook dinner for the family.,The students cook the dinner for the family.,B,The students cook the dinner for the family.,The students cook dinner for the family.,sampled
+121,A1,My brother watch the news at nine.,I'm brother watch the news at n.,My brother watch the news at nine.,B,My brother watch the news at nine.,I'm brother watch the news at n.,greedy
+44,A1,She found a elephant near the park.,She found a elephant near the park.,The elephant lost her leg along.,A,She found a elephant near the park.,The elephant lost her leg along.,greedy
+88,A1,He bought a elephant yesterday.,She bought an elephant yesterday.,He bought a elephant yesterday.,A,She bought an elephant yesterday.,He bought a elephant yesterday.,sampled
+100,A1,The manager read a book every night.,The manager read a book every night.,the manager read a book every night.,A,The manager read a book every night.,the manager read a book every night.,greedy
+93,A1,The teachers sings a song at the party.,The teachers sing a song at the party.,The teachers sings a song at the party.,B,The teachers sings a song at the party.,The teachers sing a song at the party.,greedy
+86,A1,The doctors sings a song at the party.,the doctorssssinger,The doctors sings a song at the party.,B,The doctors sings a song at the party.,the doctorssssinger,greedy
+8,A1,The managers watches the news at nine.,The managers watch the news at nine.,The managers watch the news at 9.00.,tie,,,
+123,A1,Small children reads a book every night.,Small children read a book every night.,Small children reads a book every night.,B,Small children reads a book every night.,Small children read a book every night.,greedy
+20,A1,She found an banana near the park.,She found an banana near the park.,She found an apple near the park.,A,She found an banana near the park.,She found an apple near the park.,greedy
+55,A2,Our neighbor play football after class.,Our neighbor play soccer after class.,Our neighbor play football after class.,B,Our neighbor play football after class.,Our neighbor play soccer after class.,greedy
+108,A2,The teachers cleans the classroom after lunch.,The teachers clean the classroom after lunch.,Teachers clean the classroom after lunch.,A,The teachers clean the classroom after lunch.,Teachers clean the classroom after lunch.,greedy
+17,A2,She found an dog near the park.,She found an dog near the park.,She found an dog nearby the park.,A,She found an dog near the park.,She found an dog nearby the park.,greedy
+77,A2,Our neighbors studies hard before every exam.,Our neighbors study hard before every exam.,Our neighbors studies hard before every exam.,B,Our neighbors studies hard before every exam.,Our neighbors study hard before every exam.,greedy

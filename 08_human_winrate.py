@@ -25,9 +25,17 @@ ap.add_argument("--annotator", default="A1", help="anonymous label, no real name
 args = ap.parse_args()
 
 pairs = json.load(open("outputs/winrate_pairs.json", encoding="utf-8"))
-done = pd.read_csv(OUT_CSV) if os.path.exists(OUT_CSV) else pd.DataFrame(columns=COLS)
-seen = set(zip(done.id, done.annotator))
-todo = [p for p in pairs if (p["id"], args.annotator) not in seen]
+done = (pd.read_csv(OUT_CSV, dtype={"annotator": str}, keep_default_na=False)
+        if os.path.exists(OUT_CSV) else pd.DataFrame(columns=COLS))
+
+
+def key(i, a, b):   # the texts are part of the key, so a retrained RLHF model gets judged again
+    return int(i), frozenset((a.strip(), b.strip()))
+
+
+current = {key(p["id"], p["baseline"], p["rlhf"]) for p in pairs}
+seen = {(key(r.id, r.response_a, r.response_b), r.annotator) for r in done.itertuples()}
+todo = [p for p in pairs if (key(p["id"], p["baseline"], p["rlhf"]), args.annotator) not in seen]
 random.Random(sum(map(ord, args.annotator))).shuffle(todo)
 
 print(__doc__)
@@ -59,7 +67,10 @@ for p in todo:
               response_b=b, preferred=pref, winner="tie" if pref == "tie" else src[pref]))
     print()
 
-w = done.winner.value_counts().to_dict()
+valid = [key(r.id, r.response_a, r.response_b) in current for r in done.itertuples()]
+if not all(valid):
+    print(f"Ignoring {valid.count(False)} old votes on outputs of an earlier RLHF model.")
+w = done.loc[valid].winner.value_counts().to_dict()
 rl, bl, tie = w.get("rlhf", 0), w.get("baseline", 0), w.get("tie", 0)
 n = rl + bl + tie
 summary = {"comparisons": n, "rlhf_wins": rl, "baseline_wins": bl, "ties": tie,

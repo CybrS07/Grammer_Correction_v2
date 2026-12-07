@@ -23,11 +23,12 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--annotator", default="A1", help="anonymous label, no real names")
 args = ap.parse_args()
 
-pairs = json.load(open("data/candidates.json"))
-done = pd.read_csv(OUT_CSV) if os.path.exists(OUT_CSV) else pd.DataFrame(columns=COLS)
+pairs = json.load(open("data/candidates.json", encoding="utf-8"))
+done = (pd.read_csv(OUT_CSV, dtype={"annotator": str}) if os.path.exists(OUT_CSV)
+        else pd.DataFrame(columns=COLS))
 seen = set(zip(done.pair_id, done.annotator))
 todo = [p for p in pairs if (p["pair_id"], args.annotator) not in seen]
-random.Random(hash(args.annotator) % 1000).shuffle(todo)
+random.Random(sum(map(ord, args.annotator))).shuffle(todo)   # str hash() changes every run
 
 print(__doc__)
 print(f"{len(done)} comparisons already stored. Answer: a / b / t (tie) / q (quit)\n")
@@ -56,5 +57,6 @@ for p in todo:
     done.to_json(OUT_JSON, orient="records", indent=2, force_ascii=False)
     print()
 
-print(f"\nTotal stored comparisons: {len(done)} "
-      f"({'OK' if len(done) >= 100 else 'need ' + str(100 - len(done)) + ' more'})")
+usable = int(done.preferred.isin(["A", "B"]).sum())   # ties are dropped by 05, so don't count them
+print(f"\nTotal stored comparisons: {len(done)}, usable (non-tie): {usable} "
+      f"({'OK' if usable >= 100 else 'need ' + str(100 - usable) + ' more'})")

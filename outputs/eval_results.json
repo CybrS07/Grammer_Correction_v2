@@ -68,6 +68,14 @@
     "threshold": -1.3036012053489685,
     "count": 60
   },
+  "human_winrate": {
+    "comparisons": 60,
+    "rlhf_wins": 58,
+    "baseline_wins": 2,
+    "ties": 0,
+    "win_rate_excl_ties": 0.9666666666666667,
+    "win_rate_ties_half": 0.9666666666666667
+  },
   "reward_model": {
     "n_train": 2,
     "n_heldout": 1,

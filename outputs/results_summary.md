@@ -31,3 +31,5 @@ Changes baseline -> RLHF: {'improved': 0, 'regressed': 12, 'both_correct': 0, 'b
 High reward but wrong (RLHF): 60
 
 Reward model held-out accuracy: 0.000 (n=1)
+
+Human win rate: {'comparisons': 60, 'rlhf_wins': 58, 'baseline_wins': 2, 'ties': 0, 'win_rate_excl_ties': 0.9666666666666667, 'win_rate_ties_half': 0.9666666666666667}
