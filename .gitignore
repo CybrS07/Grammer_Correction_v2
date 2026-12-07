@@ -6,3 +6,5 @@ __pycache__/
 outputs/reward_model/
 outputs/rlhf_model/
 outputs/rm_SIMULATED/
+
+*.safetensors
